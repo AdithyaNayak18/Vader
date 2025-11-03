@@ -1,2 +1,2 @@
-# SecureAgenticBrowser
-Secure Agentic browser for final yer project
+# Vader
+Secure Agentic browser for final year project
